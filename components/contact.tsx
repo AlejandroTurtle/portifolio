@@ -231,7 +231,7 @@ export function Contact() {
         </div>
 
         <footer className="mt-24 pt-8 border-t border-border text-center text-sm text-muted-foreground">
-          <p>© 2025 Alejandro Gomes. Todos os direitos reservados.</p>
+          <p>© {new Date().getFullYear()} Alejandro Gomes. Todos os direitos reservados.</p>
         </footer>
       </div>
     </section>

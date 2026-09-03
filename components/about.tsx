@@ -4,26 +4,26 @@ import { Card, CardContent } from "@/components/ui/card"
 const skills = [
   {
     icon: Code2,
-    title: "Backend Development",
-    description: "Especialista em C# (.NET), Node.js e criação de APIs RESTful robustas e escaláveis.",
+    title: "React Native",
+    description: "Aplicativos responsivos, performáticos e integrados a serviços nativos para Android e iOS.",
     color: "text-accent",
   },
   {
     icon: Database,
-    title: "Banco de Dados",
-    description: "Experiência com SQL Server, PostgreSQL, MySQL e MongoDB para soluções de persistência.",
+    title: "APIs e dados",
+    description: "Integração com APIs RESTful, fluxos assíncronos e bancos PostgreSQL, MySQL e SQL Server.",
     color: "text-accent",
   },
   {
     icon: Smartphone,
-    title: "Mobile Development",
-    description: "Desenvolvimento de aplicativos mobile com React Native e publicação na Play Store.",
+    title: "Produto e interface",
+    description: "Transformação de protótipos do Figma em experiências claras, acessíveis e fiéis ao produto.",
     color: "text-accent",
   },
   {
     icon: Server,
-    title: "Arquitetura",
-    description: "Implementação de padrões MVC, CRUD, APIs e arquitetura de microsserviços.",
+    title: "Qualidade e entrega",
+    description: "Testes com Jest, Git, Kanban e preparação de aplicativos para Google Play e App Store.",
     color: "text-accent",
   },
 ]
@@ -35,9 +35,9 @@ export function About() {
         <div className="max-w-3xl mx-auto text-center mb-16">
           <h2 className="text-4xl sm:text-5xl font-bold mb-6 text-balance">Sobre mim</h2>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            Desenvolvedor Full Stack apaixonado por criar soluções elegantes para problemas complexos. Especializado em
-            desenvolvimento backend com C# e Node.js, com experiência em criar APIs robustas, sistemas de gerenciamento
-            e aplicações mobile.
+            Sou Alejandro, desenvolvedor mobile com experiência profissional em React Native e no ecossistema
+            JavaScript/TypeScript. Construo interfaces a partir do Figma, conecto aplicativos a APIs e cuido de estados,
+            desempenho e publicação — sempre buscando código limpo e uma experiência simples para quem usa.
           </p>
         </div>
 
@@ -62,16 +62,21 @@ export function About() {
           <h3 className="text-2xl font-bold mb-8 text-center">Tecnologias</h3>
           <div className="flex flex-wrap justify-center gap-3">
             {[
-              "C#",
-              ".NET",
-              "Node.js",
+              "JavaScript",
+              "TypeScript",
               "React Native",
-              "SQL Server",
+              "React",
+              "Next.js",
+              "Node.js",
+              "Express",
               "PostgreSQL",
-              "MongoDB",
-              "REST API",
+              "MySQL",
+              "SQL Server",
+              "Firebase",
+              "Jest",
+              "Figma",
               "Git",
-              "Docker",
+              "Kanban",
             ].map((tech) => (
               <span
                 key={tech}

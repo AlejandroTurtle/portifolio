@@ -31,6 +31,9 @@ export function Navigation() {
             <a href="#about" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Sobre
             </a>
+            <a href="#experience" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              Experiência
+            </a>
             <a href="#projects" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Projetos
             </a>
@@ -51,12 +54,12 @@ export function Navigation() {
               </a>
             </Button>
             <Button variant="ghost" size="icon" asChild>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <a href="https://www.linkedin.com/in/alejandro-gomes/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                 <Linkedin className="h-5 w-5" />
               </a>
             </Button>
             <Button variant="ghost" size="icon" asChild>
-              <a href="mailto:alejandrogomes@email.com" aria-label="Email">
+              <a href="mailto:alejandrogomes23@hotmail.com" aria-label="Email">
                 <Mail className="h-5 w-5" />
               </a>
             </Button>

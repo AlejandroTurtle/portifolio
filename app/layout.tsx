@@ -1,16 +1,12 @@
 import type React from 'react';
 import type { Metadata } from 'next';
-import { Inter, Geist_Mono } from 'next/font/google';
 import { Analytics } from '@vercel/analytics/next';
 import './globals.css';
 
-const inter = Inter({ subsets: ['latin'] });
-const _geistMono = Geist_Mono({ subsets: ['latin'] });
-
 export const metadata: Metadata = {
-  title: 'Alejandro Gomes - Full Stack Developer',
+  title: 'Alejandro Gomes - Desenvolvedor Mobile',
   description:
-    'Portfolio de Alejandro Gomes - Desenvolvedor Full Stack especializado em C#, .NET, Node.js e React Native',
+    'Portfólio de Alejandro Gomes, desenvolvedor mobile especializado em React Native, TypeScript e integração de APIs.',
   generator: 'v0.app',
   icons: {
     icon: [
@@ -24,7 +20,7 @@ export const metadata: Metadata = {
       },
       {
         url: '/agLogo.jpg',
-        type: 'image/svg+xml',
+        type: 'image/jpeg',
       },
     ],
   },
@@ -37,7 +33,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR" className="dark">
-      <body className={`${inter.className} font-sans antialiased`}>
+      <body className="font-sans antialiased">
         {children}
         <Analytics />
       </body>

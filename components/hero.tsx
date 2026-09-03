@@ -1,7 +1,7 @@
 'use client';
 
 import { Button } from '@/components/ui/button';
-import { ArrowRight, Download } from 'lucide-react';
+import { ArrowRight, Download, MapPin } from 'lucide-react';
 import Image from 'next/image';
 
 export function Hero() {
@@ -18,16 +18,14 @@ export function Hero() {
                 Alejandro Gomes
               </h1>
               <p className="text-xl sm:text-2xl text-muted-foreground">
-                Full Stack Developer
+                Desenvolvedor Mobile
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed max-w-2xl">
-                Desenvolvedor com experiência em{' '}
-                <span className="text-accent font-semibold">Node.js</span> e{' '}
-                <span className="text-accent font-semibold">React Native</span>.
-                Criando APIs robustas e aplicações modernas. Atualmente
-                estudando <span className="text-primary font-semibold">C#</span>{' '}
-                e <span className="text-primary font-semibold">Kotlin</span>.
+                Transformo ideias e protótipos em aplicativos rápidos, intuitivos e prontos para crescer, com{' '}
+                <span className="text-accent font-semibold">React Native</span>,{' '}
+                <span className="text-accent font-semibold">TypeScript</span> e integração com APIs.
               </p>
+              <p className="flex items-center gap-2 text-sm text-muted-foreground"><MapPin className="h-4 w-4 text-primary" />Belo Horizonte, MG</p>
             </div>
 
             <div className="flex flex-wrap gap-4">
@@ -48,21 +46,21 @@ export function Hero() {
               </Button>
             </div>
 
-            <div className="flex gap-8 pt-4">
+            <div className="grid grid-cols-3 gap-4 pt-4 sm:gap-8">
               <div>
-                <div className="text-3xl font-bold text-primary">10+</div>
-                <div className="text-sm text-muted-foreground">Projetos</div>
+                <div className="text-2xl font-bold text-primary sm:text-3xl">2023</div>
+                <div className="text-sm text-muted-foreground">Início na área</div>
               </div>
               <div>
-                <div className="text-3xl font-bold text-accent">3+</div>
+                <div className="text-2xl font-bold text-accent sm:text-3xl">2</div>
                 <div className="text-sm text-muted-foreground">
-                  Anos de experiência
+                  Experiências profissionais
                 </div>
               </div>
               <div>
-                <div className="text-3xl font-bold text-accent">1</div>
+                <div className="text-xl font-bold text-accent sm:text-2xl">iOS + Android</div>
                 <div className="text-sm text-muted-foreground">
-                  App publicado
+                  Publicação em lojas
                 </div>
               </div>
             </div>
