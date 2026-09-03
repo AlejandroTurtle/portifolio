@@ -10,7 +10,7 @@ const screens = [
   "/images/Conduo15.jpeg", "/images/Conduo11.jpeg", "/images/Conduo8.jpeg",
   "/images/Conduo2.jpeg", "/images/Conduo3.jpeg", "/images/Conduo4.jpeg",
   "/images/Conduo5.jpeg", "/images/Conduo6.jpeg", "/images/Conduo7.jpeg",
-  "/images/Conduo9.jpeg", "/images/Conduo10.jpeg", "/images/Conduo12.jpeg",
+  "/images/Conduo9.jpeg", "/images/Conduo10.jpeg",
   "/images/Conduo13.jpeg", "/images/Conduo14.jpeg", "/images/Conduo.jpeg",
 ]
 
@@ -21,7 +21,7 @@ export function ConduoGallery() {
   return <div className="min-w-0">
     <div className="mb-4 flex items-center justify-between gap-4">
       <div><p className="font-semibold">Explore o aplicativo</p><p className="text-sm text-muted-foreground">Clique em uma tela para ampliar</p></div>
-      <span className="flex items-center gap-2 text-sm text-muted-foreground"><Images className="h-4 w-4" />15 telas</span>
+      <span className="flex items-center gap-2 text-sm text-muted-foreground"><Images className="h-4 w-4" />14 telas</span>
     </div>
     <div className="flex snap-x gap-5 overflow-x-auto px-2 pb-5 pt-2 [scrollbar-width:thin]">
       {screens.map((src, index) => <button key={src} type="button" onClick={() => setSelected(index)} className="group/phone relative w-40 shrink-0 snap-center rounded-[1.8rem] border-[6px] border-zinc-900 bg-zinc-900 p-0.5 shadow-xl transition hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4">
