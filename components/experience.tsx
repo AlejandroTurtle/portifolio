@@ -2,13 +2,13 @@ import { BriefcaseBusiness, CheckCircle2 } from "lucide-react"
 
 const experiences = [
   {
-    role: "Desenvolvedor Júnior",
+    role: "Desenvolvedor Mobile Pleno",
     company: "Grupo Hinova",
     period: "Jun 2025 — atual",
     highlights: [
-      "Desenvolvimento do aplicativo VISTO em React Native e da versão web em Next.js/React.",
-      "Implementação de interfaces a partir do Figma, integração com APIs e otimização de estados e fluxos assíncronos.",
-      "Colaboração com Produto e QA em um fluxo ágil com Kanban para entregar features estáveis e escaláveis.",
+      "Desenvolvimento do aplicativo VISTO em React Native e da versão web em Next.js/React, com interfaces responsivas para smartphones e tablets.",
+      "Integração com APIs REST, gerenciamento global com Redux e testes com Jest e React Native Testing Library.",
+      "Notificações com Firebase Cloud Messaging, otimização de performance e aplicação de Clean Architecture e MVVM.",
     ],
   },
   {

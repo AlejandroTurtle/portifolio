@@ -35,7 +35,7 @@ export function About() {
         <div className="max-w-3xl mx-auto text-center mb-16">
           <h2 className="text-4xl sm:text-5xl font-bold mb-6 text-balance">Sobre mim</h2>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            Sou Alejandro, desenvolvedor mobile com experiência profissional em React Native e no ecossistema
+            Sou Alejandro, Desenvolvedor Mobile Pleno com experiência profissional em React Native e no ecossistema
             JavaScript/TypeScript. Construo interfaces a partir do Figma, conecto aplicativos a APIs e cuido de estados,
             desempenho e publicação — sempre buscando código limpo e uma experiência simples para quem usa.
           </p>
@@ -69,10 +69,14 @@ export function About() {
               "Next.js",
               "Node.js",
               "Express",
+              "Redux",
               "PostgreSQL",
               "MySQL",
               "SQL Server",
               "Firebase",
+              "React Native Testing Library",
+              "Clean Architecture",
+              "MVVM",
               "Jest",
               "Figma",
               "Git",

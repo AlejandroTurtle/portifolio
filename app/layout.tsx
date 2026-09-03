@@ -4,9 +4,9 @@ import { Analytics } from '@vercel/analytics/next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Alejandro Gomes - Desenvolvedor Mobile',
+  title: 'Alejandro Gomes - Desenvolvedor Mobile Pleno',
   description:
-    'Portfólio de Alejandro Gomes, desenvolvedor mobile especializado em React Native, TypeScript e integração de APIs.',
+    'Portfólio de Alejandro Gomes, Desenvolvedor Mobile Pleno especializado em React Native, TypeScript, Redux, Firebase e arquitetura de aplicativos.',
   generator: 'v0.app',
   icons: {
     icon: [

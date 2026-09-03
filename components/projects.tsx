@@ -1,7 +1,7 @@
-import Image from "next/image"
 import { ExternalLink, Github, ShieldCheck, Smartphone, Users, WalletCards } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { ProjectCard } from "@/components/project-card"
+import { ConduoGallery } from "@/components/conduo-gallery"
 
 const projects = [
   { title: "WatchPal", eyebrow: "Aplicativo mobile", description: "App para acompanhar séries e filmes, organizar favoritos e visualizar estatísticas de episódios, horas assistidas e títulos concluídos.", image: "/images/WatchPal.jpeg", imageMode: "phone" as const, tags: ["React Native", "TypeScript", "Prisma", "Node.js"], github: "https://github.com/AlejandroTurtle/WatchPalApi", demo: "https://www.mediafire.com/folder/b5n8nuhyzys7b/Apps" },
@@ -34,15 +34,13 @@ export function Projects() {
             <div>
               <span className="inline-flex rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-sm font-semibold text-primary">Case em destaque · Aplicativo mobile</span>
               <h3 className="mt-5 text-4xl font-bold sm:text-5xl">Conduo</h3>
-              <p className="mt-5 text-lg leading-relaxed text-muted-foreground">Plataforma que conecta alunos a instrutores de direção, centralizando descoberta, agenda, pagamentos e acompanhamento das aulas em uma experiência mobile segura.</p>
+              <p className="mt-5 text-lg leading-relaxed text-muted-foreground">Marketplace que conecta alunos a instrutores independentes, reunindo busca, disponibilidade em tempo real, agenda, pagamentos, chat e acompanhamento das aulas.</p>
               <div className="mt-8 grid gap-5 sm:grid-cols-2">
                 {conduoHighlights.map(({ icon: Icon, title, text }) => <div key={title} className="rounded-xl border border-border/60 bg-background/50 p-4"><Icon className="mb-3 h-5 w-5 text-primary" /><h4 className="font-semibold">{title}</h4><p className="mt-1 text-sm leading-relaxed text-muted-foreground">{text}</p></div>)}
               </div>
-              <div className="mt-7 flex flex-wrap gap-2">{["React Native", "TypeScript", "Experiência mobile", "Integração de APIs"].map(tag => <span key={tag} className="rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary">{tag}</span>)}</div>
+              <div className="mt-7 flex flex-wrap gap-2">{["React Native", "Next.js", "TypeScript", "Node.js", "PostgreSQL", "Redis", "WebSocket", "Firebase", "Google Maps"].map(tag => <span key={tag} className="rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary">{tag}</span>)}</div>
             </div>
-            <div className="relative mx-auto h-[560px] w-full max-w-[620px]" aria-label="Telas do aplicativo Conduo">
-              {[{src:"/images/Conduo15.jpeg", cls:"left-1/2 top-0 z-20 -translate-x-1/2"},{src:"/images/Conduo11.jpeg", cls:"left-0 top-24 z-10 -rotate-6"},{src:"/images/Conduo8.jpeg", cls:"right-0 top-24 z-10 rotate-6"}].map(phone => <div key={phone.src} className={`absolute w-[42%] max-w-[230px] rounded-[2.1rem] border-[7px] border-zinc-900 bg-zinc-900 p-1 shadow-2xl ${phone.cls}`}><div className="absolute left-1/2 top-1.5 z-10 h-4 w-16 -translate-x-1/2 rounded-full bg-zinc-900" /><div className="relative aspect-[9/20] overflow-hidden rounded-[1.55rem]"><Image src={phone.src} alt="Tela do Conduo" fill className="object-cover" sizes="230px" /></div></div>)}
-            </div>
+            <ConduoGallery />
           </div>
         </article>
         <div className="mb-8 flex items-end justify-between gap-6"><div><h3 className="text-2xl font-bold">Outros projetos</h3><p className="mt-2 text-muted-foreground">Uma seleção de produtos mobile, web e backend.</p></div><Button variant="outline" asChild className="hidden sm:inline-flex"><a href="https://github.com/AlejandroTurtle?tab=repositories" target="_blank" rel="noreferrer"><Github className="mr-2 h-4 w-4" />Todos no GitHub<ExternalLink className="ml-2 h-4 w-4" /></a></Button></div>
